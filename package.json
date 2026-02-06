@@ -1,0 +1,26 @@
+{
+  "name": "whatsapp-forwarding-bot",
+  "version": "2.0.0",
+  "description": "WhatsApp bot that forwards all message types between groups",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index-diagnostic.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "forwarding",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "winston": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

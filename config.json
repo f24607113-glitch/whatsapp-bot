@@ -1,0 +1,21 @@
+{
+  "logFile": "bot.log",
+  "forwardedFile": "forwarded.json",
+  "auth": {
+    "clientId": "whatsapp-forward-bot"
+  },
+  "forwardDelay": {
+    "min": 5000,
+    "max": 10000
+  },
+  "mappings": [
+    {
+      "source": "AAA",
+      "target": "BBB"
+    },
+    {
+      "source": "ABAB",
+      "target": "CCC"
+    }
+  ]
+}
